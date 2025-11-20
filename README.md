@@ -1,6 +1,6 @@
-# MERN Agent Distributor — Project
+# MERN — Project
 
-This document contains a complete project scaffold for the MERN Stack application requested: Admin login, agent creation/management, CSV upload and distribution among 5 agents, and display of distributed lists.
+This document contains a complete project for the MERN Stack application requested:
 
 It uses:
 
